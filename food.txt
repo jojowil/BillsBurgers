@@ -1,0 +1,8 @@
+Hamburger|8.99
+Cheeseburger|9.99
+Bacon Burger|11.99
+Bacon Cheeseburger|12.99
+Footlong Hot Dog|5.99
+Grilled Cheese|4.99
+Small Fries|6.99
+Large Fries|8.99
